@@ -6,9 +6,9 @@ I build web applications with Laravel, Node.js and Python, connect them to servi
 
 📍 Gummersbach, Germany
 
-🎯 **Looking for a working student role (Werkstudent) in software engineering, AI or backend development**
+🎯 **Open to working student (Werkstudent), part-time and full-time roles in software engineering, AI or backend development**
 
-🗓️ Available immediately, up to 20 hours per week
+🗓️ Work permission in Germany: 140 full days or 280 half days per year; please contact me for details
 
 ## Projects
 
