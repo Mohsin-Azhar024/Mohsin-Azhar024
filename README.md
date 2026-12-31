@@ -41,4 +41,4 @@ I build web applications with Laravel and Python, connect them to services such 
 
 ## Contact
 
-[Portfolio](https://mohsin-azhar024.github.io/Portfolio-Moshin-Azhar/) · [LinkedIn](https://www.linkedin.com/in/malikmohsinazhar/) · [malikmohsinazhar@gmail.com](mailto:malikmohsinazhar@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/malikmohsinazhar/) · [malikmohsinazhar@gmail.com](mailto:malikmohsinazhar@gmail.com)
