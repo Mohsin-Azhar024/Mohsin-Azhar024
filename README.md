@@ -38,7 +38,7 @@ I build web applications with Laravel, Node.js and Python, connect them to servi
 | **Knowledge Graphs with Small Open-Weight LLMs** (TH Köln, in progress) | Builds knowledge graphs from scientific articles with small open-weight language models | Python, RAG, RDF |
 | [**PCA on Handwritten Digits**](https://github.com/Mohsin-Azhar024/PCA-ML) | Notebook showing how PCA affects a KNN classifier on handwritten digits (Kaggle Digit Recognizer) | Python, scikit-learn |
 | [**Telecom Churn: Exploratory Data Analysis**](https://github.com/Mohsin-Azhar024/EDA-Telecom) | Practice script exploring telecom customer churn, based on a Kaggle series | Python, pandas, Seaborn |
-| [**Personal Portfolio Website**](https://github.com/Mohsin-Azhar024/Portfolio-Moshin-Azhar) ([live site](https://malik-mohsin-azhar.onrender.com)) | Personal website with my projects, experience and skills | HTML, CSS, JavaScript |
+| [**Personal Portfolio Website**](https://github.com/Mohsin-Azhar024/Portfolio-Moshin-Azhar) ([live site](https://mohsin-azhar024.github.io/Portfolio-Moshin-Azhar/)) | Personal website with my projects, experience and skills | HTML, CSS |
 
 ## Experience and education
 
@@ -55,4 +55,4 @@ I build web applications with Laravel, Node.js and Python, connect them to servi
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/malikmohsinazhar/) · [malikmohsinazhar@gmail.com](mailto:malikmohsinazhar@gmail.com) · [Portfolio](https://malik-mohsin-azhar.onrender.com)
+[LinkedIn](https://www.linkedin.com/in/malikmohsinazhar/) · [malikmohsinazhar@gmail.com](mailto:malikmohsinazhar@gmail.com) · [Portfolio](https://mohsin-azhar024.github.io/Portfolio-Moshin-Azhar/)
