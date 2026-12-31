@@ -10,6 +10,13 @@ I build web applications with Laravel and Python, connect them to services such 
 
 ## Selected projects
 
+<p>
+  <img src="https://raw.githubusercontent.com/Mohsin-Azhar024/Mohsin-Azhar024/main/Gemini_Generated_Image_9fb0b9faf5a828c2.jpeg" width="32%" alt="Masha AI voice assistant">
+  <a href="https://github.com/Mohsin-Azhar024/Intelligent-Resume-Parsing-in-Python-Using-Generative-AI"><img src="https://raw.githubusercontent.com/Mohsin-Azhar024/Intelligent-Resume-Parsing-in-Python-Using-Generative-AI/main/Gemini_Generated_Image_ddd23e219c6071d9.jpeg" width="32%" alt="Resume Parser web app"></a>
+  <a href="https://github.com/Mohsin-Azhar024/NexHire-AI-Powered-Recruitment-Platform"><img src="https://raw.githubusercontent.com/Mohsin-Azhar024/NexHire-AI-Powered-Recruitment-Platform/main/Gemini_Generated_Image_d0900777e15409f1.jpeg" width="32%" alt="NexHire recruitment platform"></a>
+</p>
+</p>
+
 | Project | What it is | Technologies |
 | --- | --- | --- |
 | **Masha Voice Assistant** (private code) | Voice assistant for Windows that understands Urdu, English and German | Python, Claude |
