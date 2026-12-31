@@ -15,7 +15,6 @@ I build web applications with Laravel and Python, connect them to services such 
   <a href="https://github.com/Mohsin-Azhar024/Intelligent-Resume-Parsing-in-Python-Using-Generative-AI"><img src="https://raw.githubusercontent.com/Mohsin-Azhar024/Intelligent-Resume-Parsing-in-Python-Using-Generative-AI/main/Gemini_Generated_Image_ddd23e219c6071d9.jpeg" width="32%" alt="Resume Parser web app"></a>
   <a href="https://github.com/Mohsin-Azhar024/NexHire-AI-Powered-Recruitment-Platform"><img src="https://raw.githubusercontent.com/Mohsin-Azhar024/NexHire-AI-Powered-Recruitment-Platform/main/Gemini_Generated_Image_d0900777e15409f1.jpeg" width="32%" alt="NexHire recruitment platform"></a>
 </p>
-</p>
 
 | Project | What it is | Technologies |
 | --- | --- | --- |
@@ -24,6 +23,7 @@ I build web applications with Laravel and Python, connect them to services such 
 | **Linked Open Data and Knowledge Graphs** (TH Köln, in progress) | Builds knowledge graphs from scientific articles with small open-weight language models | Python, RAG, RDF |
 | [**Resume Parser**](https://github.com/Mohsin-Azhar024/Intelligent-Resume-Parsing-in-Python-Using-Generative-AI) | Turns PDF and Word resumes into structured data with a language model | Python, Flask, Gemini API |
 | [**NexHire**](https://github.com/Mohsin-Azhar024/NexHire-AI-Powered-Recruitment-Platform) | Recruitment platform with candidate profiles, employer accounts, payments and online interviews. Final year and internship project | PHP, Laravel, Stripe, Zoom |
+| [**DRMS**](https://github.com/Mohsin-Azhar024/Donor-Resource-Management-System-DRMS) | Management system for charities: donors, payments, student admissions, staff and expenses, with a dashboard, filters and Excel/CSV export | PHP, Laravel, MySQL, PHPUnit |
 | [**PhotoID**](https://github.com/Mohsin-Azhar024/PhotoID-Custom-Shopify-Metafield-Manager) | Shopify app that manages shop metafields and adds an agreement checkbox to the cart | PHP, Laravel, Shopify API |
 
 ## Experience and education
